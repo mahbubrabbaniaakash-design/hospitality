@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline'; connect-src 'self' https://zbtrfavnctdwgieskexc.supabase.co; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>পারিবারিক চিকিৎসা হিসাব</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#00008E">
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside id="side"><div class="brand"><span class="logo">✚</span><b id="brand"></b></div><nav id="nav"></nav></aside>
+<div id="scrim"></div>
+<div class="main">
+  <header class="top">
+    <button id="menuBtn" class="btn icon ghost" aria-label="Menu">☰</button>
+    <input type="search" id="gsearch" aria-label="Search">
+    <div class="status"><span id="saved"></span><small id="privacy"></small></div>
+    <button id="langBtn" class="btn ghost"></button>
+    <button id="lockBtn" class="btn icon ghost" aria-label="Lock" hidden>🔒</button>
+  </header>
+  <main id="view"></main>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<div id="printArea"></div>
+<script src="js/core.js"></script>
+<script src="js/config.js"></script>
+<script src="js/db.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/reports.js"></script>
+<script src="js/export.js"></script>
+<script src="js/backup.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
